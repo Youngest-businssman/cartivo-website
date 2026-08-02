@@ -1,0 +1,10 @@
+{
+  "name": "CARTIVO TOOLS",
+  "short_name": "CARTIVO TOOLS",
+  "start_url": "/#home",
+  "display": "standalone",
+  "background_color": "#080b14",
+  "theme_color": "#7c3aed",
+  "description": "Free Online Tools for Everyone",
+  "icons": []
+}

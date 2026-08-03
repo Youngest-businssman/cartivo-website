@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "name": "Merge PDF",
+    "category": "PDF Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 2,
+    "name": "Split PDF",
+    "category": "PDF Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 3,
+    "name": "Compress PDF",
+    "category": "PDF Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 4,
+    "name": "Rotate PDF",
+    "category": "PDF Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 5,
+    "name": "Unlock PDF",
+    "category": "PDF Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 6,
+    "name": "Protect PDF",
+    "category": "PDF Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 7,
+    "name": "PDF to Word",
+    "category": "PDF Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 8,
+    "name": "Word to PDF",
+    "category": "PDF Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 9,
+    "name": "PDF to JPG",
+    "category": "PDF Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 10,
+    "name": "JPG to PDF",
+    "category": "PDF Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 11,
+    "name": "Add Page Numbers",
+    "category": "PDF Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 12,
+    "name": "Extract Text from PDF",
+    "category": "PDF Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 13,
+    "name": "Extract Images from PDF",
+    "category": "PDF Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 14,
+    "name": "Delete PDF Pages",
+    "category": "PDF Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 15,
+    "name": "PDF to PNG",
+    "category": "PDF Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 16,
+    "name": "Compress Image",
+    "category": "Image Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 17,
+    "name": "Resize Image",
+    "category": "Image Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 18,
+    "name": "Crop Image",
+    "category": "Image Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 19,
+    "name": "JPG ⇄ PNG",
+    "category": "Image Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 20,
+    "name": "Convert WEBP",
+    "category": "Image Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 21,
+    "name": "Image Converter",
+    "category": "Image Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 22,
+    "name": "Rotate Image",
+    "category": "Image Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 23,
+    "name": "Flip Image",
+    "category": "Image Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 24,
+    "name": "Watermark Image",
+    "category": "Image Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 25,
+    "name": "Add Text to Image",
+    "category": "Image Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 26,
+    "name": "Image to Base64",
+    "category": "Image Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 27,
+    "name": "Blur Image",
+    "category": "Image Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 28,
+    "name": "Brightness / Contrast",
+    "category": "Image Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 29,
+    "name": "Grayscale",
+    "category": "Image Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 30,
+    "name": "Invert Colors",
+    "category": "Image Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 31,
+    "name": "Word Counter",
+    "category": "Text Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 32,
+    "name": "Character Counter",
+    "category": "Text Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 33,
+    "name": "Case Converter",
+    "category": "Text Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 34,
+    "name": "Remove Duplicate Lines",
+    "category": "Text Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 35,
+    "name": "Text Sorter",
+    "category": "Text Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 36,
+    "name": "Text Reverser",
+    "category": "Text Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 37,
+    "name": "Random Text Generator",
+    "category": "Text Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 38,
+    "name": "Lorem Ipsum Generator",
+    "category": "Text Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 39,
+    "name": "Find & Replace",
+    "category": "Text Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 40,
+    "name": "Count Sentences",
+    "category": "Text Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 41,
+    "name": "Extract Emails",
+    "category": "Text Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 42,
+    "name": "Extract URLs",
+    "category": "Text Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 43,
+    "name": "Remove Extra Spaces",
+    "category": "Text Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 44,
+    "name": "Age Calculator",
+    "category": "Calculators",
+    "tier": "Free"
+  },
+  {
+    "id": 45,
+    "name": "Percentage Calculator",
+    "category": "Calculators",
+    "tier": "Free"
+  },
+  {
+    "id": 46,
+    "name": "BMI Calculator",
+    "category": "Calculators",
+    "tier": "Free"
+  },
+  {
+    "id": 47,
+    "name": "EMI Calculator",
+    "category": "Calculators",
+    "tier": "Free"
+  },
+  {
+    "id": 48,
+    "name": "GST Calculator",
+    "category": "Calculators",
+    "tier": "Free"
+  },
+  {
+    "id": 49,
+    "name": "Discount Calculator",
+    "category": "Calculators",
+    "tier": "Free"
+  },
+  {
+    "id": 50,
+    "name": "Loan Calculator",
+    "category": "Calculators",
+    "tier": "Free"
+  },
+  {
+    "id": 51,
+    "name": "Date Calculator",
+    "category": "Calculators",
+    "tier": "Free"
+  },
+  {
+    "id": 52,
+    "name": "Tip Calculator",
+    "category": "Calculators",
+    "tier": "Tier1"
+  },
+  {
+    "id": 53,
+    "name": "Fuel Cost Calculator",
+    "category": "Calculators",
+    "tier": "Tier1"
+  },
+  {
+    "id": 54,
+    "name": "Mortgage Calculator",
+    "category": "Calculators",
+    "tier": "Tier2"
+  },
+  {
+    "id": 55,
+    "name": "Investment (Future Value)",
+    "category": "Calculators",
+    "tier": "Tier2"
+  },
+  {
+    "id": 56,
+    "name": "Calories Burned",
+    "category": "Calculators",
+    "tier": "Tier1"
+  },
+  {
+    "id": 57,
+    "name": "JSON Formatter",
+    "category": "Developer Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 58,
+    "name": "JSON Validator",
+    "category": "Developer Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 59,
+    "name": "Base64 Encode",
+    "category": "Developer Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 60,
+    "name": "Base64 Decode",
+    "category": "Developer Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 61,
+    "name": "URL Encode",
+    "category": "Developer Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 62,
+    "name": "URL Decode",
+    "category": "Developer Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 63,
+    "name": "HTML Minifier",
+    "category": "Developer Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 64,
+    "name": "CSS Minifier",
+    "category": "Developer Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 65,
+    "name": "JavaScript Minifier",
+    "category": "Developer Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 66,
+    "name": "Color Picker",
+    "category": "Developer Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 67,
+    "name": "SQL Formatter",
+    "category": "Developer Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 68,
+    "name": "XML to JSON",
+    "category": "Developer Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 69,
+    "name": "JavaScript Obfuscator",
+    "category": "Developer Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 70,
+    "name": "Regex Tester",
+    "category": "Developer Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 71,
+    "name": "SQL Minifier",
+    "category": "Developer Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 72,
+    "name": "YAML to JSON",
+    "category": "Developer Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 73,
+    "name": "QR Code Generator",
+    "category": "Utility Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 74,
+    "name": "Barcode Generator",
+    "category": "Utility Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 75,
+    "name": "Password Generator",
+    "category": "Utility Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 76,
+    "name": "UUID Generator",
+    "category": "Utility Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 77,
+    "name": "Hash Generator",
+    "category": "Utility Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 78,
+    "name": "Random Number Generator",
+    "category": "Utility Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 79,
+    "name": "Unit Converter",
+    "category": "Utility Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 80,
+    "name": "Time Zone Converter",
+    "category": "Utility Tools",
+    "tier": "Free"
+  },
+  {
+    "id": 81,
+    "name": "URL Parser",
+    "category": "Utility Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 82,
+    "name": "IP Lookup",
+    "category": "Utility Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 83,
+    "name": "User Agent Parser",
+    "category": "Utility Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 84,
+    "name": "Diff Checker",
+    "category": "Utility Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 85,
+    "name": "Number to Words",
+    "category": "Utility Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 86,
+    "name": "Meta Tag Generator",
+    "category": "SEO Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 87,
+    "name": "Keyword Density",
+    "category": "SEO Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 88,
+    "name": "Robots.txt Generator",
+    "category": "SEO Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 89,
+    "name": "Sitemap Generator",
+    "category": "SEO Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 90,
+    "name": "Readability Score",
+    "category": "SEO Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 91,
+    "name": "Open Graph Generator",
+    "category": "SEO Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 92,
+    "name": "Favicon Generator",
+    "category": "SEO Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 93,
+    "name": "Title Checker",
+    "category": "SEO Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 94,
+    "name": "Heading Structure Checker",
+    "category": "SEO Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 95,
+    "name": "Permalink Generator",
+    "category": "SEO Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 96,
+    "name": "Password Strength Checker",
+    "category": "Security Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 97,
+    "name": "JWT Decoder",
+    "category": "Security Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 98,
+    "name": "Random Key Generator",
+    "category": "Security Tools",
+    "tier": "Tier1"
+  },
+  {
+    "id": 99,
+    "name": "Bcrypt Generator",
+    "category": "Security Tools",
+    "tier": "Tier2"
+  },
+  {
+    "id": 100,
+    "name": "SSL Checker",
+    "category": "Security Tools",
+    "tier": "Tier2"
+  }
+]

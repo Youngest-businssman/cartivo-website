@@ -1,0 +1,15 @@
+{
+  "name": "CARTIVO TOOLS",
+  "short_name": "CARTIVO TOOLS",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#ff6b00",
+  "background_color": "#fff7e8",
+  "icons": [
+    {
+      "src": "/assets/cartivo-tools-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

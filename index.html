@@ -62,6 +62,16 @@ slot4:`<script>atOptions={'key':'b31eef65b0e866bd3df0bdc35658dac2','format':'ifr
 let auth=null, authMode='signin', currentTool=null, useStarted=0, timer=null;
 const tierRank={Free:0,Tier1:1,Tier2:2};
 const catIcon={ "PDF Tools":"📄","Image Tools":"🖼️","Text Tools":"✍️","Calculators":"🧮","Developer Tools":"💻","Utility Tools":"🧰","SEO Tools":"🔎","Security Tools":"🛡️"};
+const tool_groups=[
+  ["PDF Tools",TOOLS.filter(t=>t.category==="PDF Tools")],
+  ["Image Tools",TOOLS.filter(t=>t.category==="Image Tools")],
+  ["Text Tools",TOOLS.filter(t=>t.category==="Text Tools")],
+  ["Calculators",TOOLS.filter(t=>t.category==="Calculators")],
+  ["Developer Tools",TOOLS.filter(t=>t.category==="Developer Tools")],
+  ["Utility Tools",TOOLS.filter(t=>t.category==="Utility Tools")],
+  ["SEO Tools",TOOLS.filter(t=>t.category==="SEO Tools")],
+  ["Security Tools",TOOLS.filter(t=>t.category==="Security Tools")]
+];
 
 function getTier(){return localStorage.getItem('cartivoTier')||'Free'}
 function usageCount(){return Number(localStorage.getItem('cartivoUsage')||0)}
